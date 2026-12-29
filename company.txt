@@ -1,0 +1,4 @@
+Acme Learning Hub (fictional demo knowledge base)
+The Python Data Analytics course lasts 12 weeks. It covers Python, SQL, pandas and visualization. Classes take place on Saturdays. The course fee is INR 8,000.
+The beginner SQL course lasts 6 weeks and covers SELECT, joins, grouping and subqueries. The course fee is INR 4,000.
+Students can contact support at support@example.com. This is a fictional example, not a real service.

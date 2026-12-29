@@ -1,0 +1,2 @@
+Acme Learning Hub demo policies
+Students may request a refund within 7 days of enrollment if they have completed less than 20 percent of the course. Refund requests are sent to support@example.com. Certificates are issued after completing all assignments and passing the final assessment.
